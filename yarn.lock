@@ -3314,24 +3314,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nanopub/nanopub-elements@npm:^0.5.0":
-  version: 0.5.0
-  resolution: "@nanopub/nanopub-elements@npm:0.5.0"
+"@nanopub/nanopub-elements@npm:^0.6.0":
+  version: 0.6.0
+  resolution: "@nanopub/nanopub-elements@npm:0.6.0"
   dependencies:
-    "@nanopub/nanopub-js": "npm:^0.5.0"
+    "@nanopub/nanopub-js": "npm:^0.7.0"
     dompurify: "npm:^3.3.1"
-  checksum: 10c0/34d1090e49f7437612c40a069e1c5bd39d3b1229a1ddbbe4653a4b0e5d280140c9d26c64b12de47d8608c3ee14ac2ae9fc392184f1fd7f324b17d8301768c67b
-  languageName: node
-  linkType: hard
-
-"@nanopub/nanopub-js@npm:^0.5.0":
-  version: 0.5.0
-  resolution: "@nanopub/nanopub-js@npm:0.5.0"
-  dependencies:
-    "@rdfjs/types": "npm:^2.0.1"
-    "@traqula/parser-sparql-1-1": "npm:^1.2.1"
-    n3: "npm:^2.0.0"
-  checksum: 10c0/4a68c167caf3b264dd1fec51778f9b4968e4051d326892f1a5e9c90b07c86dcf14bd23ac1af8f6938c016e5be18d9ec10917f18306c97c3babc903ed1ac0db32
+  checksum: 10c0/0c2761929280f6ea2f26753e63615b6bb6c42d2d8e93e0e029466d16c0fbba0bbf195497c7008b89471bb775521c5e052e4f109941077c64c0bd29a27c7d422b
   languageName: node
   linkType: hard
 
@@ -9927,7 +9916,7 @@ __metadata:
     "@docusaurus/theme-common": "npm:^3.10.0"
     "@easyops-cn/docusaurus-search-local": "npm:^0.55.1"
     "@mdx-js/react": "npm:^3.1.1"
-    "@nanopub/nanopub-elements": "npm:^0.5.0"
+    "@nanopub/nanopub-elements": "npm:^0.6.0"
     "@nanopub/nanopub-js": "npm:^0.7.0"
     "@types/node": "npm:^25.5.2"
     "@types/react": "npm:^19.2.14"
