@@ -3336,13 +3336,13 @@ __metadata:
   linkType: hard
 
 "@nanopub/nanopub-js@npm:^0.7.0":
-  version: 0.7.0
-  resolution: "@nanopub/nanopub-js@npm:0.7.0"
+  version: 0.7.1
+  resolution: "@nanopub/nanopub-js@npm:0.7.1"
   dependencies:
     "@rdfjs/types": "npm:^2.0.1"
     "@traqula/parser-sparql-1-1": "npm:^1.2.1"
     n3: "npm:^2.0.0"
-  checksum: 10c0/24f8e8047c461fac69f17173f79e29d3297dc37002c46e86bf7b2a0318c0fbb30d58650746ff5ae86f7fcaa91f7f832dd9371a388112543644943e27b3771e67
+  checksum: 10c0/a1a66cd085690824fcc5b4895a8909efb5df36296691df639eb14d628840472243cae7ff654b506c87274d3de98b60e8e5221a057692714f3ce61487238763d2
   languageName: node
   linkType: hard
 
