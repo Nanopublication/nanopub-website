@@ -3335,6 +3335,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@nanopub/nanopub-js@npm:^0.8.0":
+  version: 0.8.0
+  resolution: "@nanopub/nanopub-js@npm:0.8.0"
+  dependencies:
+    "@rdfjs/types": "npm:^2.0.1"
+    "@traqula/parser-sparql-1-1": "npm:^1.2.1"
+    n3: "npm:^2.0.0"
+  checksum: 10c0/b84a231b8bac5ad2920a30c8e67e61abf28dfc0f88c17c1dd7967d1f8ff872eecae1a5eed8ff3567f85f7ad35b19714f3e8d57c3f79378f603aedf2f58120449
+  languageName: node
+  linkType: hard
+
 "@napi-rs/wasm-runtime@npm:^0.2.3":
   version: 0.2.12
   resolution: "@napi-rs/wasm-runtime@npm:0.2.12"
@@ -9917,7 +9928,7 @@ __metadata:
     "@easyops-cn/docusaurus-search-local": "npm:^0.55.1"
     "@mdx-js/react": "npm:^3.1.1"
     "@nanopub/nanopub-elements": "npm:^0.6.0"
-    "@nanopub/nanopub-js": "npm:^0.7.0"
+    "@nanopub/nanopub-js": "npm:^0.8.0"
     "@types/node": "npm:^25.5.2"
     "@types/react": "npm:^19.2.14"
     clsx: "npm:^2.1.1"
