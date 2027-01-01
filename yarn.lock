@@ -6544,14 +6544,14 @@ __metadata:
   linkType: hard
 
 "dompurify@npm:^3.3.1, dompurify@npm:^3.3.3":
-  version: 3.5.2
-  resolution: "dompurify@npm:3.5.2"
+  version: 3.5.3
+  resolution: "dompurify@npm:3.5.3"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10c0/58f591f15cda318f66917d35844ec119b99e00d03b0f3d1de28caf9f36baa36462fdc70199e1bdad321b7a6cce91db6197f7ea50d58292f9cf76de0ecc0c816c
+  checksum: 10c0/39ca7af07973348756b3ffe3a7cc009f0e688d38184db164a958e8dfd65ebf59c748752bc3db442e2ea0f4248420b6ed33ab970a0f16b4057fde186faacb1942
   languageName: node
   linkType: hard
 
